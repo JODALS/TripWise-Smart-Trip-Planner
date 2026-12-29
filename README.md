@@ -66,16 +66,15 @@ No installation, build step, or backend server is needed.
 
 ## Screenshots
 
-> Add your screenshots here before submission.
-
 | View | Screenshot |
 |---|---|
-| Dashboard & Weather | `<!-- Add screenshot path -->` |
-| Currency Converter & Budget | `<!-- Add screenshot path -->` |
-| Itinerary & Overlap Warning | `<!-- Add screenshot path -->` |
-| Saved Trips & Favourites | `<!-- Add screenshot path -->` |
-| Destination Comparison | `<!-- Add screenshot path -->` |
-| Dark Mode & Mobile Layout | `<!-- Add screenshot path -->` |
+| Dashboard & Currency Converter | ![Dashboard](screenshots/01-dashboard.png) |
+| Search Destination | ![Search Destination](screenshots/02-search-destination.png) |
+| Create A Trip | ![Create A Trip](screenshots/03-create-trip.png) |
+| Saved Trips & Favourites | ![Saved Trips](screenshots/04-saved-trips.png) |
+| Itinerary | ![Destination Comparison](screenshots/05-Itinerary.png) |
+| Destination Comparison | ![Destination Comparison](screenshots/06-compare-trips.png) |
+| Theme (Light & Dark Mode) | ![Theme](screenshots/07-theme.png) |
 
 ---
 
